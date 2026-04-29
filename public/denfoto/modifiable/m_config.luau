@@ -12,6 +12,8 @@ local extensionStates = {
 
 	"#(extensionStates/1 : true)Enable super / subscript", "boolean", "Determines whether super / subscript mappings can be accessed";
 
+	"#(extensionStates/1 : true)Enable the Modifiable dictionary", "Determines whether the modifiable dictionary is active";
+
 	"#(extensionStates/1 : true)Enable UIPaint", "boolean", "If enabled, UIPaint will be accesable inside modifiable";
 }
 
