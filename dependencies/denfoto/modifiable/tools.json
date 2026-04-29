@@ -1,0 +1,11 @@
+{
+  "m_pasting": "Toggle between pasting options",
+  "m_select": "Select a GUI object",
+  "m_move": "Move a GUI object",
+  "m_scale": "Resize a GUI object",
+  "m_image": "Specifies the asset id of the texture to display",
+  "m_drawing": "Open UIPaint",
+  "m_symbol": "Insert a new symbol",
+  "m_emoji": "Insert a new emoji",
+  "m_shape": "Insert a new shape"
+}
