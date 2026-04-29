@@ -4,8 +4,8 @@
 
 local httpService = game:GetService("HttpService")
 
-local url = "https://raw.githubusercontent.com/denfoto/modifiable"
-local rawUrl = "https://raw.githubusercontent.com/denfoto/modifiable/dependencies/dependencies.json"
+local url = "https://raw.githubusercontent.com/denfoto/modifiable/main"
+local rawUrl = "https://raw.githubusercontent.com/denfoto/modifiable/main/dependencies/dependencies.json"
 
 type dependencies = {
     {

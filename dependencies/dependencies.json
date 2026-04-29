@@ -1,7 +1,7 @@
 [
   {
     "name": "scripts.json",
-    "path": "dependencies/dev/denfoto/modifiable"
+    "path": "dependencies/denfoto/modifiable"
   },
   {
     "name": "tools.json",
